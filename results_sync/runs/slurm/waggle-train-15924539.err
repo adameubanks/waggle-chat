@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 6, in <module>
+    from waggle.annotations import build_manifest_from_annotations
+  File "/nobackup/archive/usr/adameuba/waggle_chat/waggle/annotations.py", line 10, in <module>
+    from waggle.video_dataset import max_valid_center, min_valid_center, probe_total_frames
+  File "/nobackup/archive/usr/adameuba/waggle_chat/waggle/video_dataset.py", line 9, in <module>
+    from torch.utils.data import Dataset
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/utils/__init__.py", line 8, in <module>
+    from torch.utils import (
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/utils/backcompat/__init__.py", line 2, in <module>
+    from torch._C import (
+ImportError: cannot import name '_get_backcompat_broadcast_warn' from 'torch._C' (unknown location)

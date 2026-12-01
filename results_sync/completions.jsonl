@@ -1,0 +1,1 @@
+{"finished_at": "2026-12-01T21:00:08.774091+00:00", "id": "waggle_train_002", "job_id": "15924539", "project": "waggle-chat", "script": "slurm_train.sbatch", "state": "FAILED"}
