@@ -1,0 +1,20 @@
+SLURM_JOB_ID=11165731
+node=m9g-1-5
+CUDA_VISIBLE_DEVICES=0,1,2,3
+NPROC=4
+ENV_PREFIX=/home/adameuba/.conda/envs/waggle_env
+OUTDIR=runs/train/11165731
+
+[manifest] building from 3 annotation file(s), videos_dir=/nobackup/archive/usr/adameuba/waggle_chat/data/raw_videos
+[manifest] 1/3 WaggleDance_36.mp4 (annotations 387 events)
+[manifest]   frame span: annotation max_end=8910 probed_total=9001 -> using total_frames=9001 (probe 0.05s)
+[manifest]   samples: pos=6455 neg=2484/19365 center in [30,8968] (video total 370.08s, rows in manifest 8939)
+[manifest] 2/3 WaggleDance_38.mp4 (annotations 266 events)
+[manifest]   frame span: annotation max_end=8850 probed_total=9001 -> using total_frames=9001 (probe 0.04s)
+[manifest]   samples: pos=5718 neg=3221/17154 center in [30,8968] (video total 318.91s, rows in manifest 17878)
+[manifest] 3/3 WaggleDance_41.mp4 (annotations 259 events)
+[manifest]   frame span: annotation max_end=8889 probed_total=9001 -> using total_frames=9001 (probe 0.04s)
+[manifest]   samples: pos=6026 neg=2913/18078 center in [30,8968] (video total 343.15s, rows in manifest 26817)
+[manifest] done: 26817 rows, 3 video(s), elapsed 1032.20s
+[manifest] split -> train_manifest.csv: 17878 rows, 2 videos | val_manifest.csv: 8939 rows, 1 videos
+[train] starting training; outputs -> /nobackup/archive/usr/adameuba/waggle_chat/runs/train/11165731

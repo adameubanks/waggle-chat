@@ -1,0 +1,119 @@
+/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:1763: UserWarning: Attempted to get default timeout for nccl backend, but NCCL support is not compiled
+  timeout = _get_default_timeout(backend)
+Traceback (most recent call last):
+  File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 130, in <module>
+    main()
+  File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 83, in main
+    train_binary(
+  File "/nobackup/archive/usr/adameuba/waggle_chat/waggle/train_bin.py", line 85, in train_binary
+    dist.init_process_group(backend="nccl")
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 83, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 97, in wrapper
+    func_return = func(*args, **kwargs)
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 1813, in init_process_group
+    default_pg, _ = _new_process_group_helper(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2055, in _new_process_group_helper
+    raise RuntimeError("Distributed package doesn't have NCCL built in")
+RuntimeError: Distributed package doesn't have NCCL built in
+/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:1763: UserWarning: Attempted to get default timeout for nccl backend, but NCCL support is not compiled
+  timeout = _get_default_timeout(backend)
+Traceback (most recent call last):
+  File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 130, in <module>
+    main()
+  File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 83, in main
+    train_binary(
+  File "/nobackup/archive/usr/adameuba/waggle_chat/waggle/train_bin.py", line 85, in train_binary
+    dist.init_process_group(backend="nccl")
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 83, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 97, in wrapper
+    func_return = func(*args, **kwargs)
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 1813, in init_process_group
+    default_pg, _ = _new_process_group_helper(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2055, in _new_process_group_helper
+    raise RuntimeError("Distributed package doesn't have NCCL built in")
+RuntimeError: Distributed package doesn't have NCCL built in
+/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:1763: UserWarning: Attempted to get default timeout for nccl backend, but NCCL support is not compiled
+  timeout = _get_default_timeout(backend)
+Traceback (most recent call last):
+  File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 130, in <module>
+    main()
+  File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 83, in main
+    train_binary(
+  File "/nobackup/archive/usr/adameuba/waggle_chat/waggle/train_bin.py", line 85, in train_binary
+    dist.init_process_group(backend="nccl")
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 83, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 97, in wrapper
+    func_return = func(*args, **kwargs)
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 1813, in init_process_group
+    default_pg, _ = _new_process_group_helper(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2055, in _new_process_group_helper
+    raise RuntimeError("Distributed package doesn't have NCCL built in")
+RuntimeError: Distributed package doesn't have NCCL built in
+W0418 13:25:29.489000 3525634 site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 3525658 closing signal SIGTERM
+W0418 13:25:29.493000 3525634 site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 3525659 closing signal SIGTERM
+W0418 13:25:29.493000 3525634 site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 3525661 closing signal SIGTERM
+E0418 13:25:29.672000 3525634 site-packages/torch/distributed/elastic/multiprocessing/api.py:984] failed (exitcode: 1) local_rank: 2 (pid: 3525660) of binary: /home/adameuba/.conda/envs/waggle_env/bin/python
+Traceback (most recent call last):
+  File "/home/adameuba/.conda/envs/waggle_env/bin/torchrun", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/run.py", line 991, in main
+    run(args)
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/run.py", line 982, in run
+    elastic_launch(
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+run.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-04-18_13:25:29
+  host      : m13l-1-1.rc.byu.edu
+  rank      : 0 (local_rank: 0)
+  exitcode  : -15 (pid: 3525658)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3525658
+[2]:
+  time      : 2026-04-18_13:25:29
+  host      : m13l-1-1.rc.byu.edu
+  rank      : 1 (local_rank: 1)
+  exitcode  : -15 (pid: 3525659)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3525659
+[3]:
+  time      : 2026-04-18_13:25:29
+  host      : m13l-1-1.rc.byu.edu
+  rank      : 3 (local_rank: 3)
+  exitcode  : -15 (pid: 3525661)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3525661
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-18_13:25:29
+  host      : m13l-1-1.rc.byu.edu
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 3525660)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

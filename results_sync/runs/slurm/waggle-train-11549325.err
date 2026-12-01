@@ -1,0 +1,99 @@
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 130, in <module>
+[rank0]:     main()
+[rank0]:   File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 83, in main
+[rank0]:     train_binary(
+[rank0]:   File "/nobackup/archive/usr/adameuba/waggle_chat/waggle/train_bin.py", line 87, in train_binary
+[rank0]:     torch.cuda.set_device(local_rank)
+[rank0]:   File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/cuda/__init__.py", line 584, in set_device
+[rank0]:     torch._C._cuda_setDevice(device)
+[rank0]:     ^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: AttributeError: module 'torch._C' has no attribute '_cuda_setDevice'
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 130, in <module>
+[rank2]:     main()
+[rank2]:   File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 83, in main
+[rank2]:     train_binary(
+[rank2]:   File "/nobackup/archive/usr/adameuba/waggle_chat/waggle/train_bin.py", line 87, in train_binary
+[rank2]:     torch.cuda.set_device(local_rank)
+[rank2]:   File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/cuda/__init__.py", line 584, in set_device
+[rank2]:     torch._C._cuda_setDevice(device)
+[rank2]:     ^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]: AttributeError: module 'torch._C' has no attribute '_cuda_setDevice'
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 130, in <module>
+[rank1]:     main()
+[rank1]:   File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 83, in main
+[rank1]:     train_binary(
+[rank1]:   File "/nobackup/archive/usr/adameuba/waggle_chat/waggle/train_bin.py", line 87, in train_binary
+[rank1]:     torch.cuda.set_device(local_rank)
+[rank1]:   File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/cuda/__init__.py", line 584, in set_device
+[rank1]:     torch._C._cuda_setDevice(device)
+[rank1]:     ^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]: AttributeError: module 'torch._C' has no attribute '_cuda_setDevice'
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 130, in <module>
+[rank3]:     main()
+[rank3]:   File "/nobackup/archive/usr/adameuba/waggle_chat/run.py", line 83, in main
+[rank3]:     train_binary(
+[rank3]:   File "/nobackup/archive/usr/adameuba/waggle_chat/waggle/train_bin.py", line 87, in train_binary
+[rank3]:     torch.cuda.set_device(local_rank)
+[rank3]:   File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/cuda/__init__.py", line 584, in set_device
+[rank3]:     torch._C._cuda_setDevice(device)
+[rank3]:     ^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]: AttributeError: module 'torch._C' has no attribute '_cuda_setDevice'
+W0421 10:17:13.749000 767445 site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 767470 closing signal SIGTERM
+W0421 10:17:13.750000 767445 site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 767472 closing signal SIGTERM
+E0421 10:17:13.929000 767445 site-packages/torch/distributed/elastic/multiprocessing/api.py:984] failed (exitcode: 1) local_rank: 0 (pid: 767469) of binary: /home/adameuba/.conda/envs/waggle_env/bin/python
+Traceback (most recent call last):
+  File "/home/adameuba/.conda/envs/waggle_env/bin/torchrun", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/run.py", line 991, in main
+    run(args)
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/run.py", line 982, in run
+    elastic_launch(
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+run.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-04-21_10:17:13
+  host      : m13l-1-1.rc.byu.edu
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 767471)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-04-21_10:17:13
+  host      : m13l-1-1.rc.byu.edu
+  rank      : 1 (local_rank: 1)
+  exitcode  : -15 (pid: 767470)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 767470
+[3]:
+  time      : 2026-04-21_10:17:13
+  host      : m13l-1-1.rc.byu.edu
+  rank      : 3 (local_rank: 3)
+  exitcode  : -15 (pid: 767472)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 767472
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-21_10:17:13
+  host      : m13l-1-1.rc.byu.edu
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 767469)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

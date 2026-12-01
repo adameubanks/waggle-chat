@@ -1,0 +1,31 @@
+SLURM_JOB_ID=11363514
+node=m13l-1-2
+CUDA_VISIBLE_DEVICES=0,1,2,3
+NPROC=4
+ENV_PREFIX=/home/adameuba/.conda/envs/waggle_env
+MANIFEST_DIR=runs/train/11165731
+ROOT_OUTDIR=runs/train/11363514
+
+OUTDIR=runs/train/11363514/dur_w_0.2
+epoch=1/30 lr=1.20e-03 | val=skipped (val_every=2)
+epoch=2/30 lr=1.19e-03 | val_bce=0.52173 val_dur_l1(log)=0.26920 val_dur_mae_s=0.5451 val_dur_med_ae_s=0.5359 n_dur=5719 | val_total=0.57557 | P/R/F1=0.653/0.390/0.488 bestF1=0.780@0.150 acc=0.477 AP=0.653 thr=0.5 | prob_mean=0.473 pos_rate=0.640
+epoch=3/30 lr=1.17e-03 | val=skipped (val_every=2)
+epoch=4/30 lr=1.15e-03 | val_bce=0.50400 val_dur_l1(log)=0.20610 val_dur_mae_s=0.4361 val_dur_med_ae_s=0.3724 n_dur=5719 | val_total=0.54522 | P/R/F1=0.671/0.366/0.474 bestF1=0.781@0.319 acc=0.480 AP=0.670 thr=0.5 | prob_mean=0.471 pos_rate=0.640
+epoch=5/30 lr=1.12e-03 | val=skipped (val_every=2)
+epoch=6/30 lr=1.09e-03 | val_bce=0.50848 val_dur_l1(log)=0.17152 val_dur_mae_s=0.3716 val_dur_med_ae_s=0.3320 n_dur=5719 | val_total=0.54279 | P/R/F1=0.626/0.414/0.498 bestF1=0.780@0.302 acc=0.467 AP=0.653 thr=0.5 | prob_mean=0.480 pos_rate=0.640
+epoch=7/30 lr=1.05e-03 | val=skipped (val_every=2)
+epoch=8/30 lr=1.00e-03 | val_bce=0.52335 val_dur_l1(log)=0.18043 val_dur_mae_s=0.3883 val_dur_med_ae_s=0.3519 n_dur=5719 | val_total=0.55943 | P/R/F1=0.679/0.178/0.282 bestF1=0.780@0.203 acc=0.420 AP=0.678 thr=0.5 | prob_mean=0.413 pos_rate=0.640
+epoch=9/30 lr=9.55e-04 | val=skipped (val_every=2)
+epoch=10/30 lr=9.03e-04 | val_bce=0.53396 val_dur_l1(log)=0.17350 val_dur_mae_s=0.3753 val_dur_med_ae_s=0.3632 n_dur=5719 | val_total=0.56866 | P/R/F1=0.640/0.954/0.766 bestF1=0.780@0.423 acc=0.628 AP=0.650 thr=0.5 | prob_mean=0.633 pos_rate=0.640
+epoch=11/30 lr=8.48e-04 | val=skipped (val_every=2)
+epoch=12/30 lr=7.90e-04 | val_bce=0.50864 val_dur_l1(log)=0.18169 val_dur_mae_s=0.3911 val_dur_med_ae_s=0.3580 n_dur=5719 | val_total=0.54498 | P/R/F1=0.616/0.291/0.395 bestF1=0.780@0.291 acc=0.431 AP=0.637 thr=0.5 | prob_mean=0.465 pos_rate=0.640
+epoch=13/30 lr=7.29e-04 | val=skipped (val_every=2)
+epoch=14/30 lr=6.68e-04 | val_bce=0.52059 val_dur_l1(log)=0.17253 val_dur_mae_s=0.3745 val_dur_med_ae_s=0.3588 n_dur=5719 | val_total=0.55510 | P/R/F1=0.632/0.895/0.741 bestF1=0.781@0.407 acc=0.599 AP=0.640 thr=0.5 | prob_mean=0.593 pos_rate=0.640
+epoch=15/30 lr=6.06e-04 | val=skipped (val_every=2)
+epoch=16/30 lr=5.44e-04 | val_bce=0.51229 val_dur_l1(log)=0.19788 val_dur_mae_s=0.4211 val_dur_med_ae_s=0.3569 n_dur=5719 | val_total=0.55186 | P/R/F1=0.634/0.140/0.229 bestF1=0.780@0.275 acc=0.398 AP=0.642 thr=0.5 | prob_mean=0.429 pos_rate=0.640
+epoch=17/30 lr=4.83e-04 | val=skipped (val_every=2)
+epoch=18/30 lr=4.22e-04 | val_bce=0.51106 val_dur_l1(log)=0.17790 val_dur_mae_s=0.3835 val_dur_med_ae_s=0.3632 n_dur=5719 | val_total=0.54664 | P/R/F1=0.630/0.727/0.675 bestF1=0.780@0.357 acc=0.552 AP=0.629 thr=0.5 | prob_mean=0.542 pos_rate=0.640
+epoch=19/30 lr=3.64e-04 | val=skipped (val_every=2)
+epoch=20/30 lr=3.09e-04 | val_bce=0.50427 val_dur_l1(log)=0.17144 val_dur_mae_s=0.3715 val_dur_med_ae_s=0.3573 n_dur=5719 | val_total=0.53856 | P/R/F1=0.641/0.666/0.653 bestF1=0.780@0.396 acc=0.548 AP=0.643 thr=0.5 | prob_mean=0.524 pos_rate=0.640
+epoch=21/30 lr=2.57e-04 | val=skipped (val_every=2)
+epoch=22/30 lr=2.09e-04 | val_bce=0.50628 val_dur_l1(log)=0.17737 val_dur_mae_s=0.3827 val_dur_med_ae_s=0.3576 n_dur=5719 | val_total=0.54175 | P/R/F1=0.672/0.571/0.617 bestF1=0.780@0.359 acc=0.547 AP=0.640 thr=0.5 | prob_mean=0.510 pos_rate=0.640

@@ -1,0 +1,1 @@
+train 1:   0%|          | 0/211 [00:00<?, ?it/s]train 1:   0%|          | 0/211 [05:27<?, ?it/s, bce=0.627]train 1:   0%|          | 1/211 [05:27<19:06:04, 327.45s/it, bce=0.627]slurmstepd: error: *** JOB 11519117 ON m9g-1-1 CANCELLED AT 2026-04-16T09:49:39 ***

@@ -1,0 +1,4 @@
+job=11514995 node=m9g-2-7 cuda=0
+ENV_PREFIX=/home/adameuba/.conda/envs/waggle_env
+RUN_DIR=runs/train/11514995
+cv2 import ok

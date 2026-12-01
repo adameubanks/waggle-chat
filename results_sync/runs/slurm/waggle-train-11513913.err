@@ -1,0 +1,1 @@
+cache requires opencv-python (cv2). Import failed: /home/adameuba/.conda/envs/waggle_env/lib/python3.12/site-packages/cv2/python-3.12/../../../.././libtiff.so.6: undefined symbol: jpeg12_write_raw_data, version LIBJPEG_8.0

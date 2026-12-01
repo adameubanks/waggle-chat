@@ -1,0 +1,4 @@
+job=11501464 node=m9g-1-1 cuda=0
+ENV_PREFIX=/home/adameuba/.conda/envs/waggle_env
+RUN_DIR=runs/train/11501464
+[manifest] split -> train_manifest.csv: 13553 rows, 2 videos | val_manifest.csv: 6708 rows, 1 videos

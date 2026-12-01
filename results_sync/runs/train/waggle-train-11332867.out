@@ -1,0 +1,11 @@
+SLURM_JOB_ID=11332867
+node=m13l-1-2
+CUDA_VISIBLE_DEVICES=0,1,2,3
+NPROC=4
+ENV_PREFIX=/home/adameuba/.conda/envs/waggle_env
+MANIFEST_DIR=runs/train/11165731
+OUTDIR=runs/train/11332867
+
+epoch=1/30 lr=1.20e-03 | val_bce=0.66312 val_dur_l1(log)=0.17245 val_dur_mae_s=0.3711 n_dur=5719 | val_total=0.73210 | P/R/F1=0.641/0.995/0.780 acc=0.640 AP=0.664 thr=0.5 | prob_mean=0.780 pos_rate=0.640
+epoch=2/30 lr=1.19e-03 | val_bce=0.51708 val_dur_l1(log)=0.17716 val_dur_mae_s=0.3891 n_dur=5719 | val_total=0.58794 | P/R/F1=0.656/0.358/0.463 acc=0.469 AP=0.661 thr=0.5 | prob_mean=0.465 pos_rate=0.640
+epoch=3/30 lr=1.17e-03 | val_bce=0.55253 val_dur_l1(log)=0.15951 val_dur_mae_s=0.3458 n_dur=5719 | val_total=0.61634 | P/R/F1=0.983/0.021/0.040 acc=0.373 AP=0.675 thr=0.5 | prob_mean=0.334 pos_rate=0.640

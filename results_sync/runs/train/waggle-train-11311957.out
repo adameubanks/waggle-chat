@@ -1,0 +1,8 @@
+SLURM_JOB_ID=11311957
+node=m9g-1-12
+CUDA_VISIBLE_DEVICES=0
+NPROC=1
+ENV_PREFIX=/home/adameuba/.conda/envs/waggle_env
+MANIFEST_DIR=runs/train/11165731
+OUTDIR=runs/train/11311957
+

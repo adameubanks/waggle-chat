@@ -1,0 +1,13 @@
+SLURM_JOB_ID=11488715
+node=m9g-1-1
+CUDA_VISIBLE_DEVICES=0
+ENV_PREFIX=/home/adameuba/.conda/envs/waggle_env
+VIDEO=data/raw_videos/WaggleDance_38.mp4
+CKPT=runs/train/11363514/dur_w_0.2/best.pt
+OUT_DIR=docs
+CLIP_ID=waggle38
+
+Wrote data/runs/waggle38.json and data/manifest.json in /nobackup/archive/usr/adameuba/waggle_chat/docs
+Copied video to data/clips/waggle38.mp4
+-rw-rw-r-- 1 adameuba adameuba 212 Apr 13 15:20 docs/data/manifest.json
+-rw-rw-r-- 1 adameuba adameuba 584 Apr 13 15:20 docs/data/runs/waggle38.json
